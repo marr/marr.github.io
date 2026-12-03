@@ -15,8 +15,10 @@
           :src="image"
           :alt="title"
           :class="[
-            'size-5 object-contain group-hover:opacity-90 transition-opacity',
-            imageInvert ? 'invert dark:invert-0' : '',
+            'size-5 object-contain transition-[opacity,filter] duration-200 group-hover:opacity-90',
+            imageInvert
+              ? 'invert dark:invert-0'
+              : 'grayscale group-hover:grayscale-0',
           ]"
         />
         <UIcon
@@ -60,7 +62,7 @@ interface Props {
   icon?: string
   /** Path under public/ or absolute URL for project logo */
   image?: string
-  /** Invert logo in light mode (for monochrome white SVGs) */
+  /** Invert logo in light mode (for monochrome white SVGs). When false, logo is grayscale until card hover. */
   imageInvert?: boolean
   description?: string
   tags?: string[]
