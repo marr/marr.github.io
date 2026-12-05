@@ -10,6 +10,7 @@ const isWide = computed(() => {
 const socialLinks = [
   { icon: 'i-simple-icons-github', url: 'https://github.com/marr', label: 'GitHub' },
   { icon: 'i-simple-icons-x', url: 'https://x.com/dmarr', label: 'X' },
+  { icon: 'i-simple-icons-bluesky', url: 'https://bsky.app/profile/davidmarr.bsky.social', label: 'Bluesky' },
   { icon: 'i-simple-icons-linkedin', url: 'https://linkedin.com/in/davidmarr', label: 'LinkedIn' },
 ]
 </script>
