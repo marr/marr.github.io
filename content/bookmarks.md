@@ -122,6 +122,30 @@ description: Tools I keep coming back to—data viz, docs, app shell, and UI pat
   :::project-card
   ---
   tags:
+    - Neovim
+    - Editor
+  description: Neovim setup with a sane default UI, LSP, and a fast start.
+  icon: i-simple-icons-neovim
+  title: NvChad
+  url: https://nvchad.com
+  ---
+  :::
+
+  :::project-card
+  ---
+  tags:
+    - Terminal
+    - macOS
+  description: Native terminal and multiplexer. Sessions keep running when you disconnect.
+  image: /rex-mark.svg
+  title: Rex
+  url: https://www.superlogical.com/rex
+  ---
+  :::
+
+  :::project-card
+  ---
+  tags:
     - Git
     - Self‑hosted
   description: A painless self-hosted Git service.

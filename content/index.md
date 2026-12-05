@@ -36,10 +36,6 @@ title: David Marr
 
 ::blog-featured
 ---
-slugs:
-  - /blog/homelab-flux-gitops-six-months
-  - /blog/knowledge-graph-obsidian-mcp
-  - /blog/homelab-flux-gitops-journey
 title: Writing
 description: Notes worth linking—what broke, what compounded, and what I'd ship again.
 ---
