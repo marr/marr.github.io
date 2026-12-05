@@ -23,6 +23,7 @@ Blog posts on homelab GitOps, agents, and tooling.
 - [Homelab GitOps, Six Months In: Progress is progress](https://marr.github.io/raw/blog/homelab-flux-gitops-six-months.md): Six months into the Flux/Talos homelab. Self-hosted apps are now just a prompt away.
 - [Building a Knowledge Graph with Obsidian and MCP](https://marr.github.io/raw/blog/knowledge-graph-obsidian-mcp.md): How to turn your Obsidian vault into a queryable knowledge graph that AI assistants can navigate, search, and learn from.
 - [Ralph Loops](https://marr.github.io/raw/blog/ralph-loops.md): The latest craze in AI-assisted development.
+- [A Saturday Morning Post-Quantum Workshop](https://marr.github.io/raw/blog/saturday-morning-post-quantum.md): One morning with a Cursor/Grok agent, a homelab GitOps repo, and the short list of classical keys worth fixing before lunch.
 - [A simple publishing platform](https://marr.github.io/raw/blog/simple-publishing-platform.md): How I built this site with Nuxt Content and Nuxt UI
 
 ## Profiles
