@@ -117,6 +117,30 @@ title: Staples
   :::project-card
   ---
   tags:
+    - Neovim
+    - Editor
+  description: Neovim setup with a sane default UI, LSP, and a fast start.
+  icon: i-simple-icons-neovim
+  title: NvChad
+  url: https://nvchad.com
+  ---
+  :::
+
+  :::project-card
+  ---
+  tags:
+    - Terminal
+    - macOS
+  description: Native terminal and multiplexer. Sessions keep running when you disconnect.
+  image: /rex-mark.svg
+  title: Rex
+  url: https://www.superlogical.com/rex
+  ---
+  :::
+
+  :::project-card
+  ---
+  tags:
     - Git
     - Self‑hosted
   description: A painless self-hosted Git service.
@@ -271,16 +295,7 @@ title: David Marr
 
 :ai-agent-stack
 
-::blog-featured
----
-slugs:
-  - /blog/homelab-flux-gitops-six-months
-  - /blog/knowledge-graph-obsidian-mcp
-  - /blog/homelab-flux-gitops-journey
-description: Notes worth linking—what broke, what compounded, and what I'd ship again.
-title: Writing
----
-::
+:blog-featured{description="Notes worth linking—what broke, what compounded, and what I'd ship again." title="Writing"}
 
 ::project-grid
 ---

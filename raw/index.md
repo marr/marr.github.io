@@ -14,7 +14,7 @@
 
 </ai-agent-stack>
 
-<blog-featured :slugs="["/blog/homelab-flux-gitops-six-months","/blog/knowledge-graph-obsidian-mcp","/blog/homelab-flux-gitops-journey"]" description="Notes worth linking—what broke, what compounded, and what I'd ship again." title="Writing">
+<blog-featured description="Notes worth linking—what broke, what compounded, and what I'd ship again." title="Writing">
 
 
 
